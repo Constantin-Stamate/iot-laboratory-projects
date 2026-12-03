@@ -34,3 +34,6 @@
 [submodule "traffic-light-fsm-control"]
 	path = traffic-light-fsm-control
 	url = https://github.com/Constantin-Stamate/traffic-light-fsm-control.git
+[submodule "i2c-sensor-communication"]
+	path = i2c-sensor-communication
+	url = https://github.com/Constantin-Stamate/i2c-sensor-communication.git
