@@ -37,3 +37,6 @@
 [submodule "i2c-sensor-communication"]
 	path = i2c-sensor-communication
 	url = https://github.com/Constantin-Stamate/i2c-sensor-communication.git
+[submodule "serial-binary-protocol"]
+	path = serial-binary-protocol
+	url = https://github.com/Constantin-Stamate/serial-binary-protocol.git
